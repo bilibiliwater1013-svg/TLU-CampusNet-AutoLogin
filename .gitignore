@@ -1,0 +1,20 @@
+# 仅本地留存的抓包参考资料（含内网 IP/MAC 记录，不上传）
+引用/
+
+# 开发环境与本地配置/密钥
+.vscode/
+.idea/
+.env
+.env.*
+*.user
+config.xml
+
+# 构建产物、日志与系统临时文件
+node_modules/
+dist/
+*.log
+*.tmp
+*.bak
+*.lnk
+Thumbs.db
+Desktop.ini
